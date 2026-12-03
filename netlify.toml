@@ -1,0 +1,8 @@
+[[redirects]]
+  from = "/*"
+  to = "https://fuscoinsuranceny.com/:splat"
+  status = 301
+  force = true
+
+
+
